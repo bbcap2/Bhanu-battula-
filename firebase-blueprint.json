@@ -1,0 +1,210 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Learner profile, native language preference, daily goal, streak stats, and protected subscription tier.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Authenticated Firebase UID owning this profile (immutable)."
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Learner display name (1-80 characters)."
+        },
+        "nativeLanguage": {
+          "type": "string",
+          "enum": ["EN", "HI", "TE", "TA", "KN", "ML", "BN", "MR", "GU", "PA"],
+          "description": "Selected native interface and instruction language code."
+        },
+        "proficiencyLevel": {
+          "type": "string",
+          "enum": ["BEGINNER", "ELEMENTARY", "INTERMEDIATE"],
+          "description": "Self-selected English proficiency level."
+        },
+        "dailyGoalMinutes": {
+          "type": "integer",
+          "enum": [5, 10, 15, 20],
+          "description": "Target daily practice minutes."
+        },
+        "streakDays": {
+          "type": "integer",
+          "description": "Current consecutive practice streak in days."
+        },
+        "longestStreak": {
+          "type": "integer",
+          "description": "Highest achieved consecutive practice streak in days."
+        },
+        "totalXp": {
+          "type": "integer",
+          "description": "Cumulative experience points earned."
+        },
+        "totalMinutesLearned": {
+          "type": "integer",
+          "description": "Cumulative minutes completed across lessons."
+        },
+        "lastPracticeDate": {
+          "type": "string",
+          "description": "Optional ISO date (YYYY-MM-DD) of most recent completed lesson."
+        },
+        "planTier": {
+          "type": "string",
+          "enum": ["FREE", "PREMIUM"],
+          "description": "Subscription tier. Client creation must be FREE and clients cannot self-escalate to PREMIUM."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Creation timestamp written with FieldValue.serverTimestamp() (immutable)."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Last update timestamp written with FieldValue.serverTimestamp()."
+        }
+      },
+      "required": [
+        "userId",
+        "displayName",
+        "nativeLanguage",
+        "proficiencyLevel",
+        "dailyGoalMinutes",
+        "streakDays",
+        "longestStreak",
+        "totalXp",
+        "totalMinutesLearned",
+        "planTier",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "LessonProgress": {
+      "title": "LessonProgress",
+      "description": "Completion and quiz mastery record for a 5-minute lesson.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Owner Firebase UID (immutable)."
+        },
+        "lessonId": {
+          "type": "string",
+          "description": "Lesson identifier matching the document ID (immutable)."
+        },
+        "completed": {
+          "type": "boolean",
+          "description": "Whether the learner has completed the lesson."
+        },
+        "bestScore": {
+          "type": "integer",
+          "description": "Best quiz score percentage from 0 to 100."
+        },
+        "attempts": {
+          "type": "integer",
+          "description": "Total completed attempts for this lesson."
+        },
+        "minutesSpent": {
+          "type": "integer",
+          "description": "Total minutes spent on this lesson."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Creation timestamp written with FieldValue.serverTimestamp() (immutable)."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Last update timestamp written with FieldValue.serverTimestamp()."
+        }
+      },
+      "required": [
+        "userId",
+        "lessonId",
+        "completed",
+        "bestScore",
+        "attempts",
+        "minutesSpent",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "SavedPhrase": {
+      "title": "SavedPhrase",
+      "description": "Bookmarked English phrase saved to the learner's personal wordbook.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Owner Firebase UID (immutable)."
+        },
+        "phraseId": {
+          "type": "string",
+          "description": "Phrase identifier matching the document ID (immutable)."
+        },
+        "lessonId": {
+          "type": "string",
+          "description": "Source lesson identifier."
+        },
+        "englishText": {
+          "type": "string",
+          "description": "English phrase text (1-240 characters)."
+        },
+        "phonetic": {
+          "type": "string",
+          "description": "Easy pronunciation guide (0-240 characters)."
+        },
+        "nativeLanguage": {
+          "type": "string",
+          "enum": ["EN", "HI", "TE", "TA", "KN", "ML", "BN", "MR", "GU", "PA"],
+          "description": "Language code used for the saved translation."
+        },
+        "nativeTranslation": {
+          "type": "string",
+          "description": "Meaning in the learner's native language (1-300 characters)."
+        },
+        "masteryLevel": {
+          "type": "integer",
+          "description": "Self-rated mastery level from 0 (new) to 5 (mastered)."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Creation timestamp written with FieldValue.serverTimestamp() (immutable)."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Last update timestamp written with FieldValue.serverTimestamp()."
+        }
+      },
+      "required": [
+        "userId",
+        "phraseId",
+        "lessonId",
+        "englishText",
+        "phonetic",
+        "nativeLanguage",
+        "nativeTranslation",
+        "masteryLevel",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private learner profile, language preference, streak counters, and protected subscription tier."
+    },
+    "/users/{userId}/lesson_progress/{lessonId}": {
+      "schema": { "$ref": "#/entities/LessonProgress" },
+      "description": "Per-user completion and quiz score records for each 5-minute lesson."
+    },
+    "/users/{userId}/saved_phrases/{phraseId}": {
+      "schema": { "$ref": "#/entities/SavedPhrase" },
+      "description": "Per-user saved vocabulary wordbook for flashcard practice."
+    }
+  }
+}

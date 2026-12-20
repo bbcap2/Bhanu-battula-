@@ -1,0 +1,6 @@
+{
+  "name": "English in 5 Minutes",
+  "description": "Learn English in 5 minutes a day through 10 Indian languages with guided lessons, audio pronunciation, and synced progress.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

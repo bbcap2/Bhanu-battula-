@@ -1,0 +1,617 @@
+package com.example.data.localization
+
+import com.example.data.model.LessonUnit
+import com.example.data.model.NativeLanguage
+import com.example.data.model.ProficiencyLevel
+
+data class UiStrings(
+    val appTitle: String,
+    val tagline: String,
+    val navHome: String,
+    val navLessons: String,
+    val navWordbook: String,
+    val navProfile: String,
+    val signInWithGoogle: String,
+    val chooseLanguage: String,
+    val dailyMission: String,
+    val startLesson: String,
+    val continueLesson: String,
+    val practiceAgain: String,
+    val fiveMinBadge: String,
+    val streakLabel: String,
+    val xpLabel: String,
+    val minutesLabel: String,
+    val wordOfDay: String,
+    val listenNormal: String,
+    val listenSlow: String,
+    val savePhrase: String,
+    val savedBadge: String,
+    val allLessons: String,
+    val freeLabel: String,
+    val plusLabel: String,
+    val completedLabel: String,
+    val upgradeTitle: String,
+    val upgradeSubtitle: String,
+    val viewPlan: String,
+    val wordbookTitle: String,
+    val wordbookEmptyTitle: String,
+    val wordbookEmptyBody: String,
+    val studyCards: String,
+    val profileTitle: String,
+    val nativeLanguageLabel: String,
+    val levelLabel: String,
+    val dailyGoalLabel: String,
+    val signOut: String,
+    val nextPhrase: String,
+    val startQuiz: String,
+    val finishLesson: String,
+    val quizTitle: String,
+    val correctText: String,
+    val tryAgainText: String,
+    val lessonCompleteTitle: String,
+    val searchLessonsHint: String,
+    val searchWordsHint: String
+)
+
+object AppStrings {
+    fun forLanguage(language: NativeLanguage): UiStrings = when (language) {
+        NativeLanguage.EN -> UiStrings(
+            appTitle = "English in 5 Minutes",
+            tagline = "Confident spoken English in just 5 minutes a day",
+            navHome = "Home",
+            navLessons = "Lessons",
+            navWordbook = "Wordbook",
+            navProfile = "Profile",
+            signInWithGoogle = "Continue with Google",
+            chooseLanguage = "Choose your native language",
+            dailyMission = "Today's 5-Minute Lesson",
+            startLesson = "Start Lesson",
+            continueLesson = "Continue Learning",
+            practiceAgain = "Practice Again",
+            fiveMinBadge = "5 min",
+            streakLabel = "Streak",
+            xpLabel = "XP",
+            minutesLabel = "Minutes",
+            wordOfDay = "Phrase of the Day",
+            listenNormal = "Listen",
+            listenSlow = "Slow",
+            savePhrase = "Save",
+            savedBadge = "Saved",
+            allLessons = "All Lessons",
+            freeLabel = "FREE",
+            plusLabel = "PLUS",
+            completedLabel = "Completed",
+            upgradeTitle = "E5M Plus • ₹50/month",
+            upgradeSubtitle = "Unlock all work, interview, phone & fluency lessons",
+            viewPlan = "View Plan",
+            wordbookTitle = "My Wordbook",
+            wordbookEmptyTitle = "No saved phrases yet",
+            wordbookEmptyBody = "Tap Save inside any lesson to build your personal flashcard deck.",
+            studyCards = "Flashcards",
+            profileTitle = "Your Learning Profile",
+            nativeLanguageLabel = "Native Language",
+            levelLabel = "English Level",
+            dailyGoalLabel = "Daily Goal",
+            signOut = "Sign Out",
+            nextPhrase = "Next Phrase",
+            startQuiz = "Start Quick Quiz",
+            finishLesson = "Complete Lesson",
+            quizTitle = "Quick Check",
+            correctText = "Great job!",
+            tryAgainText = "Good try — review the answer below",
+            lessonCompleteTitle = "Lesson Complete!",
+            searchLessonsHint = "Search lessons...",
+            searchWordsHint = "Search saved phrases..."
+        )
+        NativeLanguage.HI -> UiStrings(
+            appTitle = "English in 5 Minutes",
+            tagline = "रोज़ सिर्फ 5 मिनट में आत्मविश्वास से अंग्रेज़ी बोलें",
+            navHome = "होम",
+            navLessons = "पाठ",
+            navWordbook = "शब्दकोश",
+            navProfile = "प्रोफ़ाइल",
+            signInWithGoogle = "Google से जारी रखें",
+            chooseLanguage = "अपनी मातृभाषा चुनें",
+            dailyMission = "आज का 5-मिनट पाठ",
+            startLesson = "पाठ शुरू करें",
+            continueLesson = "सीखना जारी रखें",
+            practiceAgain = "फिर से अभ्यास करें",
+            fiveMinBadge = "5 मिनट",
+            streakLabel = "लगातार दिन",
+            xpLabel = "XP",
+            minutesLabel = "मिनट",
+            wordOfDay = "आज का वाक्य",
+            listenNormal = "सुनें",
+            listenSlow = "धीमे",
+            savePhrase = "सहेजें",
+            savedBadge = "सहेजा गया",
+            allLessons = "सभी पाठ",
+            freeLabel = "मुफ़्त",
+            plusLabel = "प्लस",
+            completedLabel = "पूरा हुआ",
+            upgradeTitle = "E5M Plus • ₹50/माह",
+            upgradeSubtitle = "ऑफ़िस, इंटरव्यू और फ़ोन बातचीत के सभी पाठ अनलॉक करें",
+            viewPlan = "प्लान देखें",
+            wordbookTitle = "मेरा शब्दकोश",
+            wordbookEmptyTitle = "अभी कोई वाक्य सहेजा नहीं गया",
+            wordbookEmptyBody = "अपने फ़्लैशकार्ड बनाने के लिए किसी भी पाठ में 'सहेजें' दबाएं।",
+            studyCards = "फ़्लैशकार्ड",
+            profileTitle = "आपकी प्रोफ़ाइल",
+            nativeLanguageLabel = "मातृभाषा",
+            levelLabel = "अंग्रेज़ी स्तर",
+            dailyGoalLabel = "दैनिक लक्ष्य",
+            signOut = "साइन आउट",
+            nextPhrase = "अगला वाक्य",
+            startQuiz = "छोटा क्विज़ शुरू करें",
+            finishLesson = "पाठ पूरा करें",
+            quizTitle = "त्वरित जाँच",
+            correctText = "शाबाश!",
+            tryAgainText = "अच्छा प्रयास — नीचे सही उत्तर देखें",
+            lessonCompleteTitle = "पाठ पूरा हुआ!",
+            searchLessonsHint = "पाठ खोजें...",
+            searchWordsHint = "सहेजे गए वाक्य खोजें..."
+        )
+        NativeLanguage.TE -> UiStrings(
+            appTitle = "English in 5 Minutes",
+            tagline = "రోజుకు 5 నిమిషాల్లో ఆత్మవిశ్వాసంతో ఇంగ్లీష్ మాట్లాడండి",
+            navHome = "హోమ్",
+            navLessons = "పాఠాలు",
+            navWordbook = "పదకోశం",
+            navProfile = "ప్రొఫైల్",
+            signInWithGoogle = "Google తో కొనసాగండి",
+            chooseLanguage = "మీ మాతృభాషను ఎంచుకోండి",
+            dailyMission = "నేటి 5-నిమిషాల పాఠం",
+            startLesson = "పాఠం ప్రారంభించండి",
+            continueLesson = "నేర్చుకోవడం కొనసాగించండి",
+            practiceAgain = "మళ్లీ సాధన చేయండి",
+            fiveMinBadge = "5 నిమి.",
+            streakLabel = "స్ట్రీక్",
+            xpLabel = "XP",
+            minutesLabel = "నిమిషాలు",
+            wordOfDay = "నేటి వాక్యం",
+            listenNormal = "వినండి",
+            listenSlow = "నెమ్మదిగా",
+            savePhrase = "సేవ్ చేయండి",
+            savedBadge = "సేవ్ అయింది",
+            allLessons = "అన్ని పాఠాలు",
+            freeLabel = "ఉచితం",
+            plusLabel = "ప్లస్",
+            completedLabel = "పూర్తయింది",
+            upgradeTitle = "E5M Plus • ₹50/నెలకు",
+            upgradeSubtitle = "ఉద్యోగ, ఇంటర్వ్యూ మరియు ఫోన్ సంభాషణ పాఠాలు పొందండి",
+            viewPlan = "ప్లాన్ చూడండి",
+            wordbookTitle = "నా పదకోశం",
+            wordbookEmptyTitle = "ఇంకా వాక్యాలు సేవ్ చేయలేదు",
+            wordbookEmptyBody = "ఫ్లాష్‌కార్డ్‌ల కోసం ఏ పాఠంలోనైనా సేవ్ నొక్కండి.",
+            studyCards = "ఫ్లాష్‌కార్డులు",
+            profileTitle = "మీ ప్రొఫైల్",
+            nativeLanguageLabel = "మాతృభాష",
+            levelLabel = "ఇంగ్లీష్ స్థాయి",
+            dailyGoalLabel = "రోజువారీ లక్ష్యం",
+            signOut = "సైన్ అవుట్",
+            nextPhrase = "తర్వాతి వాక్యం",
+            startQuiz = "క్విజ్ ప్రారంభించండి",
+            finishLesson = "పాఠం పూర్తి చేయండి",
+            quizTitle = "త్వరిత పరీక్ష",
+            correctText = "అద్భుతం!",
+            tryAgainText = "మంచి ప్రయత్నం — క్రింద జవాబు చూడండి",
+            lessonCompleteTitle = "పాఠం పూర్తయింది!",
+            searchLessonsHint = "పాఠాలు వెతకండి...",
+            searchWordsHint = "సేవ్ చేసిన వాక్యాలు..."
+        )
+        NativeLanguage.TA -> UiStrings(
+            appTitle = "English in 5 Minutes",
+            tagline = "தினமும் 5 நிமிடங்களில் தன்னம்பிக்கையுடன் ஆங்கிலம் பேசுங்கள்",
+            navHome = "முகப்பு",
+            navLessons = "பாடங்கள்",
+            navWordbook = "சொல்லகம்",
+            navProfile = "சுயவிவரம்",
+            signInWithGoogle = "Google உடன் தொடரவும்",
+            chooseLanguage = "உங்கள் தாய்மொழியைத் தேர்ந்தெடுக்கவும்",
+            dailyMission = "இன்றைய 5-நிமிட பாடம்",
+            startLesson = "பாடத்தைத் தொடங்கவும்",
+            continueLesson = "தொடர்ந்து கற்கவும்",
+            practiceAgain = "மீண்டும் பயிற்சி செய்",
+            fiveMinBadge = "5 நிமி.",
+            streakLabel = "தொடர்ச்சி",
+            xpLabel = "XP",
+            minutesLabel = "நிமிடங்கள்",
+            wordOfDay = "இன்றைய வாக்கியம்",
+            listenNormal = "கேளுங்கள்",
+            listenSlow = "மெதுவாக",
+            savePhrase = "சேமி",
+            savedBadge = "சேமிக்கப்பட்டது",
+            allLessons = "அனைத்து பாடங்கள்",
+            freeLabel = "இலவசம்",
+            plusLabel = "பிளஸ்",
+            completedLabel = "முடிந்தது",
+            upgradeTitle = "E5M Plus • ₹50/மாதம்",
+            upgradeSubtitle = "அலுவலகம், நேர்காணல் மற்றும் தொலைபேசி பாடங்களைத் திறக்கவும்",
+            viewPlan = "திட்டத்தைப் பார்",
+            wordbookTitle = "என் சொல்லகம்",
+            wordbookEmptyTitle = "சேமிக்கப்பட்ட வாக்கியங்கள் இல்லை",
+            wordbookEmptyBody = "ஃபிளாஷ்கார்டுகளுக்காக எந்தப் பாடத்திலும் 'சேமி' அழுத்தவும்.",
+            studyCards = "ஃபிளாஷ்கார்டுகள்",
+            profileTitle = "உங்கள் சுயவிவரம்",
+            nativeLanguageLabel = "தாய்மொழி",
+            levelLabel = "ஆங்கில நிலை",
+            dailyGoalLabel = "தினசரி இலக்கு",
+            signOut = "வெளியேறு",
+            nextPhrase = "அடுத்த வாக்கியம்",
+            startQuiz = "வினாடி வினா",
+            finishLesson = "பாடத்தை முடி",
+            quizTitle = "விரைவு தேர்வு",
+            correctText = "சிறப்பு!",
+            tryAgainText = "நல்ல முயற்சி — கீழே விடையைப் பாருங்கள்",
+            lessonCompleteTitle = "பாடம் முடிந்தது!",
+            searchLessonsHint = "பாடங்களைத் தேடு...",
+            searchWordsHint = "சேமித்த வாக்கியங்கள்..."
+        )
+        NativeLanguage.KN -> UiStrings(
+            appTitle = "English in 5 Minutes",
+            tagline = "ದಿನಕ್ಕೆ ಕೇವಲ 5 ನಿಮಿಷಗಳಲ್ಲಿ ಆತ್ಮವಿಶ್ವಾಸದಿಂದ ಇಂಗ್ಲಿಷ್ ಮಾತನಾಡಿ",
+            navHome = "ಮುಖಪುಟ",
+            navLessons = "ಪಾಠಗಳು",
+            navWordbook = "ಪದಕೋಶ",
+            navProfile = "ಪ್ರೊಫೈಲ್",
+            signInWithGoogle = "Google ಮೂಲಕ ಮುಂದುವರಿಯಿರಿ",
+            chooseLanguage = "ನಿಮ್ಮ ಮಾತೃಭಾಷೆ ಆಯ್ಕೆಮಾಡಿ",
+            dailyMission = "ಇಂದಿನ 5-ನಿಮಿಷದ ಪಾಠ",
+            startLesson = "ಪಾಠ ಪ್ರಾರಂಭಿಸಿ",
+            continueLesson = "ಕಲಿಕೆ ಮುಂದುವರಿಸಿ",
+            practiceAgain = "ಮತ್ತೆ ಅಭ್ಯಾಸ ಮಾಡಿ",
+            fiveMinBadge = "5 ನಿಮಿ.",
+            streakLabel = "ಸ್ಟ್ರೀಕ್",
+            xpLabel = "XP",
+            minutesLabel = "ನಿಮಿಷಗಳು",
+            wordOfDay = "ಇಂದಿನ ವಾಕ್ಯ",
+            listenNormal = "ಕೇಳಿ",
+            listenSlow = "ನಿಧಾನವಾಗಿ",
+            savePhrase = "ಉಳಿಸಿ",
+            savedBadge = "ಉಳಿಸಲಾಗಿದೆ",
+            allLessons = "ಎಲ್ಲಾ ಪಾಠಗಳು",
+            freeLabel = "ಉಚಿತ",
+            plusLabel = "ಪ್ಲಸ್",
+            completedLabel = "ಪೂರ್ಣಗೊಂಡಿದೆ",
+            upgradeTitle = "E5M Plus • ₹50/ತಿಂಗಳು",
+            upgradeSubtitle = "ಕಚೇರಿ, ಸಂದರ್ಶನ ಮತ್ತು ಫೋನ್ ಸಂಭಾಷಣೆ ಪಾಠಗಳನ್ನು ತೆರೆಯಿರಿ",
+            viewPlan = "ಯೋಜನೆ ನೋಡಿ",
+            wordbookTitle = "ನನ್ನ ಪದಕೋಶ",
+            wordbookEmptyTitle = "ಉಳಿಸಿದ ವಾಕ್ಯಗಳಿಲ್ಲ",
+            wordbookEmptyBody = "ಫ್ಲ್ಯಾಶ್‌ಕಾರ್ಡ್‌ಗಳಿಗಾಗಿ ಯಾವುದೇ ಪಾಠದಲ್ಲಿ 'ಉಳಿಸಿ' ಒತ್ತಿ.",
+            studyCards = "ಫ್ಲ್ಯಾಶ್‌ಕಾರ್ಡ್‌ಗಳು",
+            profileTitle = "ನಿಮ್ಮ ಪ್ರೊಫೈಲ್",
+            nativeLanguageLabel = "ಮಾತೃಭಾಷೆ",
+            levelLabel = "ಇಂಗ್ಲಿಷ್ ಮಟ್ಟ",
+            dailyGoalLabel = "ದೈನಂದಿನ ಗುರಿ",
+            signOut = "ಸೈನ್ ಔಟ್",
+            nextPhrase = "ಮುಂದಿನ ವಾಕ್ಯ",
+            startQuiz = "ಕ್ವಿಜ್ ಪ್ರಾರಂಭಿಸಿ",
+            finishLesson = "ಪಾಠ ಮುಗಿಸಿ",
+            quizTitle = "ತ್ವರಿತ ಪರೀಕ್ಷೆ",
+            correctText = "ಶಭಾಷ್!",
+            tryAgainText = "ಒಳ್ಳೆಯ ಪ್ರಯತ್ನ — ಕೆಳಗಿನ ಉತ್ತರ ನೋಡಿ",
+            lessonCompleteTitle = "ಪಾಠ ಪೂರ್ಣಗೊಂಡಿತು!",
+            searchLessonsHint = "ಪಾಠ ಹುಡುಕಿ...",
+            searchWordsHint = "ಉಳಿಸಿದ ವಾಕ್ಯಗಳು..."
+        )
+        NativeLanguage.ML -> UiStrings(
+            appTitle = "English in 5 Minutes",
+            tagline = "ദിവസവും 5 മിനിറ്റിൽ ആത്മവിശ്വാസത്തോടെ ഇംഗ്ലീഷ് സംസാരിക്കൂ",
+            navHome = "ഹോം",
+            navLessons = "പാഠങ്ങൾ",
+            navWordbook = "പദകോശം",
+            navProfile = "പ്രൊഫൈൽ",
+            signInWithGoogle = "Google ഉപയോഗിച്ച് തുടരുക",
+            chooseLanguage = "നിങ്ങളുടെ മാതൃഭാഷ തിരഞ്ഞെടുക്കൂ",
+            dailyMission = "ഇന്നത്തെ 5-മിനിറ്റ് പാഠം",
+            startLesson = "പാഠം ആരംഭിക്കൂ",
+            continueLesson = "പഠനം തുടരൂ",
+            practiceAgain = "വീണ്ടും പരിശീലിക്കൂ",
+            fiveMinBadge = "5 മിനി.",
+            streakLabel = "സ്ട്രീക്ക്",
+            xpLabel = "XP",
+            minutesLabel = "മിനിറ്റുകൾ",
+            wordOfDay = "ഇന്നത്തെ വാചകം",
+            listenNormal = "കേൾക്കൂ",
+            listenSlow = "സാവധാനം",
+            savePhrase = "സേവ്",
+            savedBadge = "സേവ് ചെയ്തു",
+            allLessons = "എല്ലാ പാഠങ്ങളും",
+            freeLabel = "സൗജന്യം",
+            plusLabel = "പ്ലസ്",
+            completedLabel = "പൂർത്തിയായി",
+            upgradeTitle = "E5M Plus • ₹50/മാസം",
+            upgradeSubtitle = "ഓഫീസ്, ഇന്റർവ്യൂ, ഫോൺ സംഭാഷണ പാഠങ്ങൾ തുറക്കൂ",
+            viewPlan = "പ്ലാൻ കാണൂ",
+            wordbookTitle = "എന്റെ പദകോശം",
+            wordbookEmptyTitle = "സേവ് ചെയ്ത വാചകങ്ങളില്ല",
+            wordbookEmptyBody = "ഫ്ലാഷ് കാർഡുകൾക്കായി ഏതെങ്കിലും പാഠത്തിൽ സേവ് അമർത്തുക.",
+            studyCards = "ഫ്ലാഷ് കാർഡുകൾ",
+            profileTitle = "നിങ്ങളുടെ പ്രൊഫൈൽ",
+            nativeLanguageLabel = "മാതൃഭാഷ",
+            levelLabel = "ഇംഗ്ലീഷ് നില",
+            dailyGoalLabel = "ദൈനംദിന ലക്ഷ്യം",
+            signOut = "സൈൻ ഔട്ട്",
+            nextPhrase = "അടുത്ത വാചകം",
+            startQuiz = "ക്വിസ് തുടങ്ങൂ",
+            finishLesson = "പാഠം പൂർത്തിയാക്കൂ",
+            quizTitle = "വേഗത്തിലുള്ള പരിശോധന",
+            correctText = "നല്ലത്!",
+            tryAgainText = "നല്ല ശ്രമം — താഴെ ഉത്തരം കാണൂ",
+            lessonCompleteTitle = "പാഠം പൂർത്തിയായി!",
+            searchLessonsHint = "പാഠങ്ങൾ തിരയൂ...",
+            searchWordsHint = "സേവ് ചെയ്ത വാചകങ്ങൾ..."
+        )
+        NativeLanguage.BN -> UiStrings(
+            appTitle = "English in 5 Minutes",
+            tagline = "দিনে মাত্র ৫ মিনিটে আত্মবিশ্বাসের সাথে ইংরেজি বলুন",
+            navHome = "হোম",
+            navLessons = "পাঠ",
+            navWordbook = "শব্দভাণ্ডার",
+            navProfile = "প্রোফাইল",
+            signInWithGoogle = "Google দিয়ে চালিয়ে যান",
+            chooseLanguage = "আপনার মাতৃভাষা বেছে নিন",
+            dailyMission = "আজকের ৫-মিনিটের পাঠ",
+            startLesson = "পাঠ শুরু করুন",
+            continueLesson = "শেখা চালিয়ে যান",
+            practiceAgain = "আবার অনুশীলন করুন",
+            fiveMinBadge = "৫ মি.",
+            streakLabel = "স্ট্রিক",
+            xpLabel = "XP",
+            minutesLabel = "মিনিট",
+            wordOfDay = "আজকের বাক্য",
+            listenNormal = "শুনুন",
+            listenSlow = "ধীরে",
+            savePhrase = "সংরক্ষণ",
+            savedBadge = "সংরক্ষিত",
+            allLessons = "সব পাঠ",
+            freeLabel = "বিনামূল্যে",
+            plusLabel = "প্লাস",
+            completedLabel = "সম্পন্ন",
+            upgradeTitle = "E5M Plus • ₹50/মাস",
+            upgradeSubtitle = "অফিস, ইন্টারভিউ ও ফোনে কথা বলার সব পাঠ আনলক করুন",
+            viewPlan = "প্ল্যান দেখুন",
+            wordbookTitle = "আমার শব্দভাণ্ডার",
+            wordbookEmptyTitle = "কোনো বাক্য সংরক্ষিত নেই",
+            wordbookEmptyBody = "ফ্ল্যাশকার্ড তৈরি করতে যেকোনো পাঠে 'সংরক্ষণ' চাপুন।",
+            studyCards = "ফ্ল্যাশকার্ড",
+            profileTitle = "আপনার প্রোফাইল",
+            nativeLanguageLabel = "মাতৃভাষা",
+            levelLabel = "ইংরেজি স্তর",
+            dailyGoalLabel = "দৈনিক লক্ষ্য",
+            signOut = "সাইন আউট",
+            nextPhrase = "পরের বাক্য",
+            startQuiz = "কুইজ শুরু করুন",
+            finishLesson = "পাঠ শেষ করুন",
+            quizTitle = "দ্রুত যাচাই",
+            correctText = "দারুণ!",
+            tryAgainText = "ভালো চেষ্টা — নিচে উত্তর দেখুন",
+            lessonCompleteTitle = "পাঠ সম্পন্ন!",
+            searchLessonsHint = "পাঠ খুঁজুন...",
+            searchWordsHint = "সংরক্ষিত বাক্য..."
+        )
+        NativeLanguage.MR -> UiStrings(
+            appTitle = "English in 5 Minutes",
+            tagline = "दररोज फक्त 5 मिनिटांत आत्मविश्वासाने इंग्रजी बोला",
+            navHome = "होम",
+            navLessons = "धडे",
+            navWordbook = "शब्दसंग्रह",
+            navProfile = "प्रोफाइल",
+            signInWithGoogle = "Google सह सुरू ठेवा",
+            chooseLanguage = "तुमची मातृभाषा निवडा",
+            dailyMission = "आजचा 5-मिनिटांचा धडा",
+            startLesson = "धडा सुरू करा",
+            continueLesson = "शिकणे सुरू ठेवा",
+            practiceAgain = "पुन्हा सराव करा",
+            fiveMinBadge = "5 मि.",
+            streakLabel = "सलग दिवस",
+            xpLabel = "XP",
+            minutesLabel = "मिनिटे",
+            wordOfDay = "आजचे वाक्य",
+            listenNormal = "ऐका",
+            listenSlow = "हळू",
+            savePhrase = "जतन करा",
+            savedBadge = "जतन केले",
+            allLessons = "सर्व धडे",
+            freeLabel = "मोफत",
+            plusLabel = "प्लस",
+            completedLabel = "पूर्ण",
+            upgradeTitle = "E5M Plus • ₹50/महिना",
+            upgradeSubtitle = "ऑफिस, मुलाखत आणि फोन संभाषणाचे सर्व धडे मिळवा",
+            viewPlan = "प्लॅन पहा",
+            wordbookTitle = "माझा शब्दसंग्रह",
+            wordbookEmptyTitle = "अद्याप कोणतेही वाक्य जतन नाही",
+            wordbookEmptyBody = "फ्लॅशकार्डसाठी कोणत्याही धड्यात 'जतन करा' दाबा.",
+            studyCards = "फ्लॅशकार्ड",
+            profileTitle = "तुमचे प्रोफाइल",
+            nativeLanguageLabel = "मातृभाषा",
+            levelLabel = "इंग्रजी स्तर",
+            dailyGoalLabel = "दैनिक ध्येय",
+            signOut = "साइन आउट",
+            nextPhrase = "पुढील वाक्य",
+            startQuiz = "क्विझ सुरू करा",
+            finishLesson = "धडा पूर्ण करा",
+            quizTitle = "झटपट तपासणी",
+            correctText = "छान!",
+            tryAgainText = "चांगला प्रयत्न — खाली उत्तर पहा",
+            lessonCompleteTitle = "धडा पूर्ण झाला!",
+            searchLessonsHint = "धडे शोधा...",
+            searchWordsHint = "जतन केलेली वाक्ये..."
+        )
+        NativeLanguage.GU -> UiStrings(
+            appTitle = "English in 5 Minutes",
+            tagline = "દરરોજ ફક્ત 5 મિનિટમાં આત્મવિશ્વાસથી અંગ્રેજી બોલો",
+            navHome = "હોમ",
+            navLessons = "પાઠ",
+            navWordbook = "શબ્દકોશ",
+            navProfile = "પ્રોફાઇલ",
+            signInWithGoogle = "Google સાથે આગળ વધો",
+            chooseLanguage = "તમારી માતૃભાષા પસંદ કરો",
+            dailyMission = "આજનો 5-મિનિટનો પાઠ",
+            startLesson = "પાઠ શરૂ કરો",
+            continueLesson = "શીખવાનું ચાલુ રાખો",
+            practiceAgain = "ફરીથી અભ્યાસ કરો",
+            fiveMinBadge = "5 મિ.",
+            streakLabel = "સ્ટ્રીક",
+            xpLabel = "XP",
+            minutesLabel = "મિનિટ",
+            wordOfDay = "આજનું વાક્ય",
+            listenNormal = "સાંભળો",
+            listenSlow = "ધીમે",
+            savePhrase = "સાચવો",
+            savedBadge = "સાચવેલ",
+            allLessons = "બધા પાઠ",
+            freeLabel = "મફત",
+            plusLabel = "પ્લસ",
+            completedLabel = "પૂર્ણ",
+            upgradeTitle = "E5M Plus • ₹50/મહિનો",
+            upgradeSubtitle = "ઓફિસ, ઇન્ટરવ્યૂ અને ફોન વાતચીતના બધા પાઠ ખોલો",
+            viewPlan = "પ્લાન જુઓ",
+            wordbookTitle = "મારો શબ્દકોશ",
+            wordbookEmptyTitle = "હજુ કોઈ વાક્ય સાચવ્યું નથી",
+            wordbookEmptyBody = "ફ્લેશકાર્ડ બનાવવા માટે કોઈપણ પાઠમાં 'સાચવો' દબાવો.",
+            studyCards = "ફ્લેશકાર્ડ",
+            profileTitle = "તમારી પ્રોફાઇલ",
+            nativeLanguageLabel = "માતૃભાષા",
+            levelLabel = "અંગ્રેજી સ્તર",
+            dailyGoalLabel = "દૈનિક લક્ષ્ય",
+            signOut = "સાઇન આઉટ",
+            nextPhrase = "આગળનું વાક્ય",
+            startQuiz = "ક્વિઝ શરૂ કરો",
+            finishLesson = "પાઠ પૂર્ણ કરો",
+            quizTitle = "ઝડપી કસોટી",
+            correctText = "શાબાશ!",
+            tryAgainText = "સારો પ્રયાસ — નીચે જવાબ જુઓ",
+            lessonCompleteTitle = "પાઠ પૂર્ણ થયો!",
+            searchLessonsHint = "પાઠ શોધો...",
+            searchWordsHint = "સાચવેલા વાક્યો..."
+        )
+        NativeLanguage.PA -> UiStrings(
+            appTitle = "English in 5 Minutes",
+            tagline = "ਰੋਜ਼ ਸਿਰਫ਼ 5 ਮਿੰਟਾਂ ਵਿੱਚ ਆਤਮਵਿਸ਼ਵਾਸ ਨਾਲ ਅੰਗਰੇਜ਼ੀ ਬੋਲੋ",
+            navHome = "ਹੋਮ",
+            navLessons = "ਪਾਠ",
+            navWordbook = "ਸ਼ਬਦਕੋਸ਼",
+            navProfile = "ਪ੍ਰੋਫਾਈਲ",
+            signInWithGoogle = "Google ਨਾਲ ਅੱਗੇ ਵਧੋ",
+            chooseLanguage = "ਆਪਣੀ ਮਾਤ-ਭਾਸ਼ਾ ਚੁਣੋ",
+            dailyMission = "ਅੱਜ ਦਾ 5-ਮਿੰਟ ਦਾ ਪਾਠ",
+            startLesson = "ਪਾਠ ਸ਼ੁਰੂ ਕਰੋ",
+            continueLesson = "ਸਿੱਖਣਾ ਜਾਰੀ ਰੱਖੋ",
+            practiceAgain = "ਮੁੜ ਅਭਿਆਸ ਕਰੋ",
+            fiveMinBadge = "5 ਮਿ.",
+            streakLabel = "ਸਟ੍ਰੀਕ",
+            xpLabel = "XP",
+            minutesLabel = "ਮਿੰਟ",
+            wordOfDay = "ਅੱਜ ਦਾ ਵਾਕ",
+            listenNormal = "ਸੁਣੋ",
+            listenSlow = "ਹੌਲੀ",
+            savePhrase = "ਸੰਭਾਲੋ",
+            savedBadge = "ਸੰਭਾਲਿਆ",
+            allLessons = "ਸਾਰੇ ਪਾਠ",
+            freeLabel = "ਮੁਫ਼ਤ",
+            plusLabel = "ਪਲੱਸ",
+            completedLabel = "ਪੂਰਾ ਹੋਇਆ",
+            upgradeTitle = "E5M Plus • ₹50/ਮਹੀਨਾ",
+            upgradeSubtitle = "ਦਫ਼ਤਰ, ਇੰਟਰਵਿਊ ਅਤੇ ਫ਼ੋਨ ਗੱਲਬਾਤ ਦੇ ਸਾਰੇ ਪਾਠ ਖੋਲ੍ਹੋ",
+            viewPlan = "ਪਲਾਨ ਵੇਖੋ",
+            wordbookTitle = "ਮੇਰਾ ਸ਼ਬਦਕੋਸ਼",
+            wordbookEmptyTitle = "ਅਜੇ ਕੋਈ ਵਾਕ ਨਹੀਂ ਸੰਭਾਲਿਆ",
+            wordbookEmptyBody = "ਫਲੈਸ਼ਕਾਰਡ ਲਈ ਕਿਸੇ ਵੀ ਪਾਠ ਵਿੱਚ 'ਸੰਭਾਲੋ' ਦਬਾਓ।",
+            studyCards = "ਫਲੈਸ਼ਕਾਰਡ",
+            profileTitle = "ਤੁਹਾਡੀ ਪ੍ਰੋਫਾਈਲ",
+            nativeLanguageLabel = "ਮਾਤ-ਭਾਸ਼ਾ",
+            levelLabel = "ਅੰਗਰੇਜ਼ੀ ਪੱਧਰ",
+            dailyGoalLabel = "ਰੋਜ਼ਾਨਾ ਟੀਚਾ",
+            signOut = "ਸਾਈਨ ਆਊਟ",
+            nextPhrase = "ਅਗਲਾ ਵਾਕ",
+            startQuiz = "ਕੁਇਜ਼ ਸ਼ੁਰੂ ਕਰੋ",
+            finishLesson = "ਪਾਠ ਪੂਰਾ ਕਰੋ",
+            quizTitle = "ਤੁਰੰਤ ਜਾਂਚ",
+            correctText = "ਸ਼ਾਬਾਸ਼!",
+            tryAgainText = "ਵਧੀਆ ਕੋਸ਼ਿਸ਼ — ਹੇਠਾਂ ਜਵਾਬ ਵੇਖੋ",
+            lessonCompleteTitle = "ਪਾਠ ਪੂਰਾ ਹੋਇਆ!",
+            searchLessonsHint = "ਪਾਠ ਲੱਭੋ...",
+            searchWordsHint = "ਸੰਭਾਲੇ ਵਾਕ..."
+        )
+    }
+
+    fun unitTitle(unit: LessonUnit, language: NativeLanguage): String = when (unit) {
+        LessonUnit.FOUNDATIONS -> when (language) {
+            NativeLanguage.HI -> "इकाई 1 • रोज़मर्रा की शुरुआत"
+            NativeLanguage.TE -> "యూనిట్ 1 • రోజువారీ పునాది"
+            NativeLanguage.TA -> "அலகு 1 • அன்றாட அடிப்படைகள்"
+            NativeLanguage.KN -> "ಘಟಕ 1 • ದಿನನಿತ್ಯದ ಮೂಲಭೂತ"
+            NativeLanguage.ML -> "യൂണിറ്റ് 1 • ദൈനംദിന അടിസ്ഥാനം"
+            NativeLanguage.BN -> "ইউনিট ১ • দৈনন্দিন ভিত্তি"
+            NativeLanguage.MR -> "घटक 1 • दैनंदिन सुरुवात"
+            NativeLanguage.GU -> "એકમ 1 • દૈનિક પાયા"
+            NativeLanguage.PA -> "ਯੂਨਿਟ 1 • ਰੋਜ਼ਾਨਾ ਬੁਨਿਆਦ"
+            NativeLanguage.EN -> "Unit 1 • Everyday Foundations"
+        }
+        LessonUnit.WORK_AND_TRAVEL -> when (language) {
+            NativeLanguage.HI -> "इकाई 2 • काम और यात्रा"
+            NativeLanguage.TE -> "యూనిట్ 2 • పని మరియు ప్రయాణం"
+            NativeLanguage.TA -> "அலகு 2 • வேலை மற்றும் பயணம்"
+            NativeLanguage.KN -> "ಘಟಕ 2 • ಕೆಲಸ ಮತ್ತು ಪ್ರಯಾಣ"
+            NativeLanguage.ML -> "യൂണിറ്റ് 2 • ജോലിയും യാത്രയും"
+            NativeLanguage.BN -> "ইউনিট ২ • কাজ ও ভ্রমণ"
+            NativeLanguage.MR -> "घटक 2 • काम आणि प्रवास"
+            NativeLanguage.GU -> "એકમ 2 • કામ અને મુસાફરી"
+            NativeLanguage.PA -> "ਯੂਨਿਟ 2 • ਕੰਮ ਅਤੇ ਯਾਤਰਾ"
+            NativeLanguage.EN -> "Unit 2 • Work & Travel"
+        }
+        LessonUnit.SOCIAL_FLUENCY -> when (language) {
+            NativeLanguage.HI -> "इकाई 3 • सहज बातचीत"
+            NativeLanguage.TE -> "యూనిట్ 3 • సులభ సంభాషణ"
+            NativeLanguage.TA -> "அலகு 3 • இயல்பான உரையாடல்"
+            NativeLanguage.KN -> "ಘಟಕ 3 • ಸಹಜ ಸಂಭಾಷಣೆ"
+            NativeLanguage.ML -> "യൂണിറ്റ് 3 • സ്വാഭാവിക സംഭാഷണം"
+            NativeLanguage.BN -> "ইউনিট ৩ • স্বাভাবিক কথোপকথন"
+            NativeLanguage.MR -> "घटक 3 • सहज संवाद"
+            NativeLanguage.GU -> "એકમ 3 • સહજ વાતચીત"
+            NativeLanguage.PA -> "ਯੂਨਿਟ 3 • ਸੁਭਾਵਿਕ ਗੱਲਬਾਤ"
+            NativeLanguage.EN -> "Unit 3 • Social Fluency"
+        }
+    }
+
+    fun levelLabel(level: ProficiencyLevel, language: NativeLanguage): String = when (level) {
+        ProficiencyLevel.BEGINNER -> when (language) {
+            NativeLanguage.HI -> "शुरुआती"
+            NativeLanguage.TE -> "ప్రారంభం"
+            NativeLanguage.TA -> "தொடக்கம்"
+            NativeLanguage.KN -> "ಆರಂಭಿಕ"
+            NativeLanguage.ML -> "തുടക്കം"
+            NativeLanguage.BN -> "প্রাথমিক"
+            NativeLanguage.MR -> "सुरुवात"
+            NativeLanguage.GU -> "શરૂઆત"
+            NativeLanguage.PA -> "ਸ਼ੁਰੂਆਤੀ"
+            NativeLanguage.EN -> "Beginner"
+        }
+        ProficiencyLevel.ELEMENTARY -> when (language) {
+            NativeLanguage.HI -> "बुनियादी"
+            NativeLanguage.TE -> "ప్రాథమికం"
+            NativeLanguage.TA -> "அடிப்படை"
+            NativeLanguage.KN -> "ಮೂಲಭೂತ"
+            NativeLanguage.ML -> "അടിസ്ഥാനം"
+            NativeLanguage.BN -> "সহজ"
+            NativeLanguage.MR -> "मूलभूत"
+            NativeLanguage.GU -> "મૂળભૂત"
+            NativeLanguage.PA -> "ਬੁਨਿਆਦੀ"
+            NativeLanguage.EN -> "Elementary"
+        }
+        ProficiencyLevel.INTERMEDIATE -> when (language) {
+            NativeLanguage.HI -> "मध्यम"
+            NativeLanguage.TE -> "మధ్యస్థం"
+            NativeLanguage.TA -> "இடைநிலை"
+            NativeLanguage.KN -> "ಮಧ್ಯಮ"
+            NativeLanguage.ML -> "ഇടത്തരം"
+            NativeLanguage.BN -> "মাঝারি"
+            NativeLanguage.MR -> "मध्यम"
+            NativeLanguage.GU -> "મધ્યમ"
+            NativeLanguage.PA -> "ਦਰਮਿਆਨਾ"
+            NativeLanguage.EN -> "Intermediate"
+        }
+    }
+}
